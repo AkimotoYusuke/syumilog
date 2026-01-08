@@ -1,0 +1,223 @@
+﻿@charset "utf-8";
+
+/* 基本レイアウト ここから↓ */
+@import url(common.css);
+html {
+	touch-action: manipulation;
+}
+
+header {
+	width: 950px; /*800*/
+	height: 70px;
+	margin: 20px auto 40px auto;
+	position: relative;
+}
+
+header h1 {
+	margin : 0;
+	position: absolute;
+}
+nav {
+	position: absolute;
+	right: 200px;
+}
+
+header div.admintag {
+	position: absolute;
+	right: 0;
+}
+header form.admin {
+	margin: 0;
+}
+nav ul {
+	list-style-type: none;
+	overflow: hidden;
+}
+nav ul li {
+	float: left;
+}
+nav ul li a:hover {
+	opacity: 0.7;
+}
+footer p {
+	margin-bottom: 0;
+	padding: 14px 0 14px 0;
+	background-image: url(../images/bg_footer.png);
+	background-repeat: repeat-x;
+	text-align: center;
+}
+footer small {
+	font-size: 100%;
+}
+/* 基本レイアウト ここまで↑ */
+
+/* 「軽自動車DIY」ページ ここから↓ */
+#main h1 {
+	margin: 0 0 20px 0;
+	padding: 8px 0 3px 40px;
+	background-image: url(../images/h1.png);
+	background-repeat: no-repeat;
+	font-size: 162%;
+}
+.solor {
+	display: inline-block;
+}
+img.float_right {
+	margin-bottom: 20px;
+	margin-left: 20px;
+	float: right;
+}
+/* 「軽自動車DIY」ページ ここまで↑ */
+
+/* 「ぷち旅」ページ ここから↓ */
+.relative {
+    position: relative;
+  }
+.absolute_akita {
+    position: absolute;
+    left: 370px;
+    top: 220px;
+}
+.absolute_shiga {
+    position: absolute;
+    left: 235px;
+    top: 405px;
+}
+.modal_photo {
+    float: left;
+}
+p.modal_travel {
+	text-align: left;
+}
+/* 「ぷち旅」ページ ここまで↑ */
+
+/* 「開発etc」ページ ここから↓ */
+.modal_photo_illust {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-13%, -33%);
+}
+.modal_photo_illust_hakureireimu {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-13%, -22%);
+}
+/* 「開発etc」ページ ここまで↑ */
+
+/* 「Web幻想郷」ページ ここから↓ */
+.webgensoukyouHeader {
+	width: 1472px;
+	height: 70px;
+	margin: 0 auto 40px auto;
+	position: relative;
+}
+
+.webgensoukyouNav {
+	position: absolute;
+	left: 170px;
+}
+
+header div.weather {
+	position: absolute;
+	width: 550px;
+	left: 740px;
+}
+
+#output {
+  font-weight: bold;
+}
+
+#weatherInfo table {
+	width: 170px;
+	margin: 0;
+}
+
+#weatherInfo th,#weatherInfo td {
+  padding: 0;
+  background-color: #fff;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+#webgensoukyouContents {
+	width: 1472px;
+	margin: 0 auto 0 auto;
+	overflow: hidden;
+}
+
+/* 「Web幻想郷」ページ ここまで↑ */
+
+/* 「過去のLog一覧」ページ ここから↓ */
+table {
+	width: 568px;
+	margin-bottom: 20px;
+	border-collapse: collapse;
+}
+table caption {
+	text-align: left;
+}
+table th, table td {
+	padding: 10px;
+	border: 1px solid #7aa7a2;
+
+}
+table th {
+	background-color: #cce8e4;
+	text-align: center;
+}
+table td {
+	text-align: left;
+}
+table .date {
+	width: 80px;
+}
+table td.date {
+	text-align: right;
+}
+/* 「過去のLog一覧」ページ ここまで↑ */
+
+/* 「ご意見・ご感想」ページ ここから↓ */
+form {
+	margin-top: 30px;
+}
+input.textfield, input.mailaddress, input.p-region, input.p-postal-code, input.address, input.telNumber, textarea {
+	border: 1px solid #d1ccb4;
+}
+input.textfield, input.mailaddress {
+	width: 250px;
+}
+textarea {
+	width: 500px;
+	height: 170px;
+	overflow-y: scroll;
+}
+/* 「ご意見・ご感想」ページ ここまで↑ */
+
+/* 「ご意見・ご感想」返答ページ ここから↓ */
+table.goyoubouhyou {
+	width: 800px;
+	margin-top: 100px;
+}
+table .id {
+	width: 20px;
+}
+table .name {
+	width: 50px;
+}
+table .email {
+	width: 50px;
+}
+table .zipno {
+	width: 50px;
+}
+table .address {
+	width: 100px;
+}
+table .telno {
+	width: 50px;
+}
+/* 「ご意見・ご感想」返答ページ ここまで↑ */
+
